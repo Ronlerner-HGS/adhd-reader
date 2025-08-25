@@ -5,7 +5,7 @@
 // @description  Makes Texts more accessible by mimicking bionic reading for most webpages. The feature helps people who are having trouble of staying in line when reading text. For example people with ADHD, Autism or other disabilities.
 // @author       Ron Lerner
 // @license      GPL
-// @match        *://*/*
+// @match        https://www.theodinproject.com/*
 // @run-at       document-idle
 // @grant        none
 // @noframes
